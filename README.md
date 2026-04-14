@@ -11,8 +11,9 @@ This project serves as an analytical solution to these challenges, providing a c
 ## 📁 Repository Structure
 
 ```
-├── etl.ipynb       # ETL process: data cleaning, transformation and feature engineering
-└── data.csv        # Processed dataset
+├── notebook.ipynb       # ETL process: data cleaning, transformation and feature engineering
+├── data/e-commerce-csv  # Raw data
+└── data/output.csv      # Processed dataset
 ```
 
 ---
